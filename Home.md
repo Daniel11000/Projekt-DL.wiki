@@ -59,3 +59,6 @@
 <br>
 
 ### Encountered Difficulties:
+In fact, the only difficulty was adjusting the speed at which the vehicle was moving and adjusting the sensitivity of the light sensors.
+<br>
+The vehicle is calibrated to trace a black line against a fairly light background.
