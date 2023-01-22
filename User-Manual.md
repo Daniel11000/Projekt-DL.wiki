@@ -1,7 +1,7 @@
 # User Manual:
 
 <br>
-<br>
+
 
 **To start the vehicle, insert a jumper into the motor controller** (only the green one)
 
@@ -16,7 +16,7 @@ You can switch between driving modes in 2 ways: with the button on the remote co
 <br>
 <br>
 
-## Remote control functions:
+## Remote control functions
 
 ![image](https://user-images.githubusercontent.com/116223576/213894870-49f81422-f53d-410f-8345-c68240b234f2.png)
 
@@ -25,7 +25,7 @@ You can switch between driving modes in 2 ways: with the button on the remote co
 <br>
 
 
-## What do the LED colors mean:
+## What do the LED colors mean
 
 * Red - driving right
 * Green - driving to the left
