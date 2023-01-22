@@ -17,6 +17,15 @@ The vehicle also has a second (additional) **Freescale KL05Z32** board, which is
 Both boards communicate via pins - the STM sends a signal when an event occurs, and the KL performs appropriate actions depending on the received signal.
 <br> <br> <br>
 
+### Important Info about project:
+
+The projects were done in 2 different IDEs:
+<br>
+•	Project **Line_Follower_PID** in _CubeIDE_
+<br>
+•	Project **Diody_proj** in _KeiluVision5_
+<br>
+<br>
 
 ## Milestones:
 
